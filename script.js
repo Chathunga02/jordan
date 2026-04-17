@@ -63,6 +63,28 @@
 // ==========================================================
 
 // Write your Group 1 code below this line.
+(function changeTheme () {
+  const themebutton = document.getElementById("theme-toggle");
+
+  themebutton.addEventListener(
+    console.log("theme changed.")
+
+  )
+  var dark = document.querySelectorAll(
+    ".dark",
+  );
+
+  
+
+  // if (data-theme="dark") {
+    
+  // } else {
+    
+  // }
+ 
+
+  
+})();
 
 // ==========================================================
 // GROUP 2 - Mobile Navbar: Hamburger Menu Toggle
